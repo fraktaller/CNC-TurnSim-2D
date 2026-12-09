@@ -1,5 +1,5 @@
 CNC TurnSim 2D (v2.6) – CNC Eszterga G-kód Szimulátor & DXF CAM
-![Letöltések](https://shields.io)
+
 A CNC TurnSim 2D egy Windows alapú, 2 tengelyes (X / Z) CNC eszterga szerszámpálya-ellenőrző, anyagleválasztás-szimulátor és beépített DXF CAM generátor (elsősorban Fanuc 10T / 0i-T és ROMI GL 250M vezérlőkhöz).
 
 📥 Letöltés és Telepítés (Windows)
