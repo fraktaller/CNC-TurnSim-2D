@@ -8,6 +8,8 @@ A program használatához nincs szükség fejlesztői környezetre:
 1. Nyisd meg a Kiadások (Releases) oldalt (vagy kattints a jobb oldali sávban a Releases részre).
 2. Töltsd le és futtasd a CNCSim_2.6_Telepito.exe telepítőfájlt.
 3. A telepítő automatikusan elhelyezi a programot (C:\Fanuc0i), telepíti a 7-szegmenses DRO kijelző betűtípusát (DSEG14 Classic Mini), és társítja a .sim kiterjesztésű szimulációs fájlokat.
+4.💡 Megjegyzés a telepítéshez (Windows SmartScreen):
+Mivel ez egy független fejlesztésű, nyílt forráskódú program (és nincs rajta fizetős vállalati digitális aláírás), a Windows az első indításkor megjelenítheti a "A Windows megvédte a számítógépet" figyelmeztetést. A telepítés folytatásához kattints a További információ (More info) feliratra, majd a megjelenő Futtatás mindenképpen (Run anyway) gombra. 
 
 ✨ Főbb funkciók
 
